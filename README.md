@@ -1,4 +1,1 @@
-# Sathyabama ERP
-
-Full portal ready for Vercel deploy.
-Connect this repo to Vercel and it will work.
+# Sathyabama ERP Portal\n\nRepo ready. Download the full index.html from chat and commit it here for complete version with photo.
