@@ -1,1 +1,1 @@
-# Sathyabama ERP Portal\n\nStudent ERP for Thanushri S. (146110062)\nSathyabama Institute of Science and Technology\n\n**Live:** https://arvindcodin.github.io/sathyabama-erp/
+# Sathyabama ERP Portal\n\n**Live Link:** https://arvindcodin.github.io/sathyabama-erp/\n\nStudent portal for Thanushri S. - School of Computing
