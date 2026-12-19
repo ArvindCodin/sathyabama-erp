@@ -1,1 +1,5 @@
-# Sathyabama ERP Portal\n\n**Live Link:** https://arvindcodin.github.io/sathyabama-erp/\n\nStudent portal for Thanushri S. - School of Computing
+# Sathyabama ERP Portal
+
+Full student portal for Thanushri S.
+
+Live on Vercel / GitHub Pages.
