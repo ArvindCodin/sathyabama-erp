@@ -1,5 +1,4 @@
-# Sathyabama ERP Portal
+# Sathyabama ERP
 
-Full student portal for Thanushri S.
-
-Live on Vercel / GitHub Pages.
+Full portal ready for Vercel deploy.
+Connect this repo to Vercel and it will work.
